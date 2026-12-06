@@ -1,0 +1,20 @@
+{
+  "name": "pulse",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "mobile"
+  ],
+  "devDependencies": {
+    "@expo/cli": "0.22.28",
+    "metro": "^0.81.5"
+  },
+  "scripts": {
+    "test": "npm --workspace backend test",
+    "typecheck": "npm --workspace backend run typecheck && npm --workspace mobile run typecheck",
+    "build": "npm --workspace backend run build && npm --workspace mobile run build:web",
+    "db:init": "npm --workspace backend run db:init",
+    "backend:dev": "npm --workspace backend run dev",
+    "mobile:start": "npm --workspace mobile run start"
+  }
+}
