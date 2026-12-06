@@ -157,7 +157,7 @@ Backend tests use an injected deterministic clock and an in-memory SQLite databa
 
 ## Known limitations
 
-- Audio and video are intentionally mocked.
+- Audio are intentionally mocked.
 - OTP codes are available only in development; there is no SMS provider.
 - Top ups are mock credits; there is no payment provider.
 - Any phone number accepted by the phone validation can request a development OTP; unknown numbers receive a new account and zero-balance wallet. OTP delivery remains mocked.
